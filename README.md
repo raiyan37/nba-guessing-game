@@ -1,9 +1,6 @@
     # NBA Player Guessing Game
     #### Video Demo:  https://youtu.be/lb2wjaR2uNM
     #### Description:
-    Project Overview:
-
-	When deciding on what I should do for my project, I thought about the hobbies in which I was passionate about. One of those hobbies was watching the NBA (National Basketball Association), especially clips on my socials. The NBA Player Guessing Game is a user interactive command-line game that challenges players to identify NBA superstars through strategic guessing. Players can make guesses about various player attributes such as their current team affiliation, physical characteristics, accolades, and draft history. The game combines basketball knowledge with reasoning to create a fun little minigame for NBA fans of all levels.
 
     Functionality:
 
