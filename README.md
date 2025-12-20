@@ -1,4 +1,4 @@
-# NBA Player Guessing Game
+# Slam Dunk Secret
 
 A command-line game where users try to identify a randomly selected NBA player by making structured guesses about their attributes. The game focuses on clear input parsing, flexible interaction, and organized game logic built around a central class.
 
