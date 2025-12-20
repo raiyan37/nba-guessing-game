@@ -4,6 +4,9 @@ A command-line game where users try to identify a randomly selected NBA player b
 
 Players can guess attributes such as team, position, championships, MVPs, height, draft year, and even partial names. The game includes two difficulty modes, visual state tracking for each guessed attribute, and input-friendly parsing that supports multiple natural language formats.
 
+## Video Demonstration
+Link: https://youtu.be/lb2wjaR2uNM
+
 ---
 
 ## Features and Techniques
